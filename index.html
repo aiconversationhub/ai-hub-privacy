@@ -63,12 +63,12 @@
       <p>The extension has no analytics, advertising or tracking code. It uses the internet only in these cases:</p>
       <ul>
         <li><strong>The AI assistant, off until you turn it on.</strong> With “On this device”, Chrome's built-in model does the work and your text stays on your device; Chrome downloads the model from Google once, if you ask for it. With your own key, the text goes straight from your browser to the service you chose: Google (<code>generativelanguage.googleapis.com</code>) or OpenAI (<code>api.openai.com</code>). What is sent is your key, your question or the task, and the text of the chats you process, up to a length limit. Suggestions also send the names of your sections, and “Ask my library” sends the titles and matching parts of up to five saved chats. Pictures are not sent. The screens that use a key name the service the text goes to, and that service's own privacy policy applies.</li>
-        <li><strong>Pictures in chats.</strong> To keep a picture, the extension downloads it from the address the chat page already uses, with your normal sign-in to that site. If a picture cannot be copied, or comes with an imported chat, only its address is saved, and Chrome loads it from there when you open that chat.</li>
+        <li><strong>Pictures in chats.</strong> To keep a picture, the extension downloads it from the address the chat page already uses, with your normal sign-in to that site. Pictures of Gemini chats are at <code>lh3.googleusercontent.com</code>, Google's picture server. If a picture cannot be copied, or comes with an imported chat, only its address is saved, and Chrome loads it from there when you open that chat.</li>
         <li><strong>Pages you open.</strong> Buttons such as “Open original chat”, the help pages for exporting, or the purchase page open that website in a normal tab.</li>
       </ul>
 
       <h3>3. On the ChatGPT, Claude and Gemini pages</h3>
-      <p>The extension runs only on <code>chatgpt.com</code>, <code>chat.openai.com</code>, <code>claude.ai</code> and <code>gemini.google.com</code>.</p>
+      <p>The extension runs only on <code>chatgpt.com</code>, <code>chat.openai.com</code>, <code>claude.ai</code> and <code>gemini.google.com</code>. It also downloads the pictures of a Gemini chat you save from <code>lh3.googleusercontent.com</code>, and does nothing else there.</p>
       <ul>
         <li><strong>Prompts.</strong> The prompt menu looks at what you type in the message box only to notice <code>//</code> and to search your prompts by what you type after it. That text is not stored and not sent anywhere. The prompt you choose is put in the message box; the site receives it only when you send your message.</li>
         <li><strong>Problem report.</strong> When a page cannot be read, you can copy a report about it. It holds the version of the extension and of Chrome, the site and page language, the number of messages found, and the structure of the page (names of elements and styles). It holds no text, titles or links, and ids are masked. The report is only copied to your clipboard; you decide whether to send it to anyone.</li>
@@ -82,6 +82,7 @@
       <h3>5. Why each permission is needed</h3>
       <ul>
         <li><strong>Access to the four sites above:</strong> to show the save button and the prompt menu, and to read the chat you save.</li>
+        <li><strong>Access to <code>lh3.googleusercontent.com</code>:</strong> to keep a copy of the pictures in the Gemini chat you save.</li>
         <li><strong>scripting:</strong> to read the chat when you save from a tab that was open before the extension was installed or updated.</li>
         <li><strong>storage, unlimitedStorage:</strong> to keep your library on your device, including long chats and pictures.</li>
         <li><strong>sidePanel:</strong> to show the library beside the chat.</li>
@@ -128,12 +129,12 @@
       <p>لا تحتوي الإضافة على أي أدوات تحليل أو إعلانات أو تتبّع. ولا تتصل بالإنترنت إلا في الحالات الآتية:</p>
       <ul>
         <li><strong>المساعد الذكي، وهو متوقف حتى تشغّله أنت.</strong> مع خيار «على هذا الجهاز» يعمل نموذج Chrome المدمج ويبقى نصك على جهازك، ويُنزّل Chrome النموذج من Google مرة واحدة إن طلبت ذلك. أما مع مفتاحك الخاص فيُرسل النص مباشرة من متصفحك إلى الخدمة التي اخترتها: Google ‏(<code dir="ltr">generativelanguage.googleapis.com</code>) أو OpenAI ‏(<code dir="ltr">api.openai.com</code>). والمُرسَل هو مفتاحك وسؤالك أو المهمة المطلوبة ونص المحادثات التي تعالجها، ضمن حد أقصى للطول. وترسل الاقتراحات أيضاً أسماء أقسامك، ويرسل «اسأل مكتبتي» عناوين خمس محادثات محفوظة على الأكثر والأجزاء المطابقة منها. لا تُرسل الصور. والشاشات التي تستخدم المفتاح تذكر اسم الخدمة التي يذهب إليها النص، وتسري عليه سياسة خصوصية تلك الخدمة.</li>
-        <li><strong>الصور في المحادثات.</strong> لحفظ صورة، تنزّلها الإضافة من العنوان نفسه الذي تستخدمه صفحة المحادثة وبتسجيل دخولك المعتاد في ذلك الموقع. وإذا تعذّر نسخ صورة، أو جاءت مع محادثة مستوردة، يُحفظ عنوانها فقط ويحمّلها Chrome من هناك عند فتح المحادثة.</li>
+        <li><strong>الصور في المحادثات.</strong> لحفظ صورة، تنزّلها الإضافة من العنوان نفسه الذي تستخدمه صفحة المحادثة وبتسجيل دخولك المعتاد في ذلك الموقع. وصور محادثات Gemini موجودة على <code dir="ltr">lh3.googleusercontent.com</code>، وهو خادم الصور في Google. وإذا تعذّر نسخ صورة، أو جاءت مع محادثة مستوردة، يُحفظ عنوانها فقط ويحمّلها Chrome من هناك عند فتح المحادثة.</li>
         <li><strong>الصفحات التي تفتحها.</strong> أزرار مثل «فتح المحادثة الأصلية» وصفحات المساعدة الخاصة بالتصدير وصفحة الشراء تفتح ذلك الموقع في تبويب عادي.</li>
       </ul>
 
       <h3>٣. داخل صفحات ChatGPT وClaude وGemini</h3>
-      <p>لا تعمل الإضافة إلا على <code dir="ltr">chatgpt.com</code> و<code dir="ltr">chat.openai.com</code> و<code dir="ltr">claude.ai</code> و<code dir="ltr">gemini.google.com</code>.</p>
+      <p>لا تعمل الإضافة إلا على <code dir="ltr">chatgpt.com</code> و<code dir="ltr">chat.openai.com</code> و<code dir="ltr">claude.ai</code> و<code dir="ltr">gemini.google.com</code>. وتُنزّل صور محادثة Gemini التي تحفظها من <code dir="ltr">lh3.googleusercontent.com</code>، ولا تفعل هناك شيئاً آخر.</p>
       <ul>
         <li><strong>الأوامر الجاهزة.</strong> تنظر قائمة الأوامر إلى ما تكتبه في مربع الرسالة لسبب واحد: ملاحظة <code dir="ltr">//</code> والبحث في أوامرك بما تكتبه بعدها. لا يُحفظ هذا النص ولا يُرسل إلى أي مكان. ويوضع الأمر الذي تختاره في مربع الرسالة، ولا يصل إلى الموقع إلا عندما ترسل رسالتك.</li>
         <li><strong>تقرير المشكلة.</strong> عندما تتعذّر قراءة صفحة يمكنك نسخ تقرير عنها. يحتوي على إصدار الإضافة وإصدار Chrome والموقع ولغة الصفحة وعدد الرسائل التي عُثر عليها وبنية الصفحة (أسماء العناصر والأنماط). ولا يحتوي على نصوص أو عناوين أو روابط، وتُخفى المعرّفات. يُنسخ التقرير إلى الحافظة فقط، وأنت من يقرر إرساله إلى أحد.</li>
@@ -147,6 +148,7 @@
       <h3>٥. سبب كل صلاحية</h3>
       <ul>
         <li><strong>الوصول إلى المواقع الأربعة أعلاه:</strong> لعرض زر الحفظ وقائمة الأوامر، وقراءة المحادثة التي تحفظها.</li>
+        <li><strong>الوصول إلى <code dir="ltr">lh3.googleusercontent.com</code>:</strong> لحفظ نسخة من صور محادثة Gemini التي تحفظها.</li>
         <li><strong dir="ltr">scripting</strong><strong>:</strong> لقراءة المحادثة عند الحفظ من تبويب كان مفتوحاً قبل تثبيت الإضافة أو تحديثها.</li>
         <li><strong dir="ltr">storage, unlimitedStorage</strong><strong>:</strong> لحفظ مكتبتك على جهازك، ومنها المحادثات الطويلة والصور.</li>
         <li><strong dir="ltr">sidePanel</strong><strong>:</strong> لعرض المكتبة بجانب المحادثة.</li>
